@@ -25,7 +25,6 @@
 │  net.status > connected | region.profile > IR | mode > resilience            │
 └──────────────────────────────────────────────────────────────────────────────┘
 
-```markdown
 # 🌍 Internet Labs
 
 **Open research for an open internet.**  
